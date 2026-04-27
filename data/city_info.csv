@@ -1,0 +1,82 @@
+# city_info.csv — Population and capital type
+CITY,POPULATION,CAPITAL,ADMIN
+Tunis,602560,primary,Tunis
+Sidi Bouzid,429912,admin,Sidi Bouzid
+Sfax,265131,admin,Sfax
+Sousse,221530,admin,Sousse
+Kairouan,186653,admin,Kairouan
+Métouia,170000,,Gabès
+Kebili,163257,admin,Kébili
+Sukrah,129693,,L’Ariana
+Gabès,116323,admin,Gabès
+Ariana,114486,admin,L’Ariana
+Sakiet ed Daier,113776,,Sfax
+Gafsa,111170,admin,Gafsa
+Msaken,110000,,Sousse
+Medenine,109409,admin,Médenine
+Béja,109299,admin,Béja
+Kasserine,108794,admin,Kasserine
+Radès,97588,,Ben Arous
+Hammamet,97579,,Nabeul
+Tataouine,95775,admin,Tataouine
+Monastir,93306,admin,Monastir
+La Marsa,92987,,Tunis
+Ben Arous,88322,admin,Ben Arous
+Sakiet ez Zit,87512,,Sfax
+Zarzis,80000,,Médenine
+Ben Gardane,79912,,Médenine
+Mahdia,79545,admin,Mahdia
+Houmt Souk,75904,,Médenine
+Fouchana,74868,,Ben Arous
+Le Kram,74132,,Tunis
+El Kef,73706,admin,Kef
+El Hamma,73512,,Gabès
+Nabeul,73128,admin,Nabeul
+Le Bardo,71416,,Tunis
+Djemmal,70587,,Monastir
+Korba,68966,,Nabeul
+Menzel Temime,65645,,Nabeul
+Ghardimaou,64170,,Jendouba
+Midoun,63528,,Médenine
+Menzel Bourguiba,61919,,Bizerte
+Manouba,58792,admin,Manouba
+Kélibia,58491,,Nabeul
+Rass el Djebel,58241,,Bizerte
+Oued Lill,57882,,Manouba
+Moknine,57111,,Monastir
+Bir Ali Ben Khalifa,54143,,Sfax
+Kelaa Kebira,52685,,Sousse
+El Jem,50611,,Mahdia
+Tebourba,50458,,Manouba
+Ksar Hellal,49376,,Monastir
+Douz,47182,,Kébili
+Bizerte,46700,admin,Bizerte
+Jendouba,46459,admin,Jendouba
+La Goulette,45711,,Tunis
+Jedeïda,45000,,Manouba
+Soliman,44672,,Nabeul
+Hammam Sousse,42691,,Sousse
+Sbiba,42091,,Kasserine
+Tabarka,41293,,Jendouba
+Sejenane,40166,,Bizerte
+Metlaoui,38634,,Gafsa
+Hammam-Lif,38401,,Ben Arous
+Teboulba,37485,,Monastir
+Tozeur,37365,admin,Tozeur
+Beni Khiar,36686,,Nabeul
+Dar Chabanne,35859,,Nabeul
+Aïne Draham,35400,,Jendouba
+Bou Salem,35192,,Jendouba
+Ez Zahra,34962,,Ben Arous
+Kalaa Srira,34548,,Sousse
+Skhira,34511,,Sfax
+Akouda,34494,,Sousse
+El Ksar,33729,,Gafsa
+Mateur,32546,,Bizerte
+Siliana,31251,admin,Siliana
+Rhennouch,28051,,Gabès
+Dahmani,27907,,Kef
+El Alia,27075,,Bizerte
+Ar Rudayyif,26976,,Gafsa
+Zaghouan,20387,admin,Zaghouan
+Nefta,22000,,

@@ -1,0 +1,71 @@
+# cities.csv — Routes entre villes tunisiennes (distances en km)
+# Noms des villes depuis tn.xlsx (avec espaces)
+# Format : FROM,TO,DISTANCE
+FROM,TO,DISTANCE
+Tunis,Bizerte,65
+Tunis,Ariana,8
+Tunis,Ben Arous,15
+Tunis,Nabeul,70
+Tunis,Hammamet,90
+Tunis,Sousse,140
+Tunis,Kairouan,160
+Tunis,Béja,110
+Tunis,Jendouba,160
+Ariana,La Marsa,12
+Ariana,Sukrah,10
+Ben Arous,Radès,8
+Ben Arous,Hammamet,80
+Nabeul,Hammamet,15
+Nabeul,Korba,30
+Nabeul,Kélibia,60
+Nabeul,Soliman,35
+Sousse,Monastir,20
+Sousse,El Jem,60
+Sousse,Kairouan,60
+Sousse,Msaken,15
+Sousse,Hammam Sousse,10
+Monastir,El Jem,45
+Monastir,Mahdia,55
+Monastir,Moknine,25
+El Jem,Sfax,60
+El Jem,Mahdia,40
+Sfax,Gabès,130
+Sfax,Sidi Bouzid,140
+Sfax,Mahdia,110
+Sfax,Medenine,210
+Kairouan,Sidi Bouzid,100
+Kairouan,Kasserine,110
+Kairouan,Siliana,90
+Sidi Bouzid,Kasserine,90
+Sidi Bouzid,Gafsa,165
+Kasserine,Gafsa,120
+Kasserine,El Kef,130
+Gafsa,Tozeur,100
+Gafsa,Metlaoui,45
+Gafsa,Kebili,130
+Gabès,Medenine,75
+Gabès,Douz,140
+Gabès,Métouia,15
+Gabès,El Hamma,25
+Medenine,Tataouine,55
+Medenine,Zarzis,60
+Medenine,Ben Gardane,60
+Medenine,Houmt Souk,75
+Douz,Tozeur,100
+Douz,Kebili,30
+Tozeur,Nefta,24
+Bizerte,Mateur,35
+Bizerte,Menzel Bourguiba,20
+Bizerte,Rass el Djebel,35
+Béja,Jendouba,80
+Béja,Siliana,70
+Béja,El Kef,90
+Jendouba,Tabarka,70
+Jendouba,Ghardimaou,50
+Jendouba,Aïne Draham,35
+Jendouba,Bou Salem,35
+El Kef,Siliana,80
+El Kef,Dahmani,40
+Siliana,Zaghouan,100
+Zaghouan,Hammamet,55
+Zaghouan,Nabeul,60
